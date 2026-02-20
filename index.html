@@ -56,9 +56,9 @@
 
     <div id="captcha-container" class="captcha-box">
         <div class="header">
-            <p>סמן את התמונות של החבורה שלנו</p>
+            <p>סמני את התמונות שאת אוהבת</p>
         </div>
-        <div id="error" class="error-msg">סמן את כל התמונות של החבורה שלנו</div>
+        <div id="error" class="error-msg">סמני את כל התמונות שאת אוהבת</div>
         <div class="grid" id="imageGrid"></div>
         <div class="footer">
             <button class="btn" onclick="checkCaptcha()">אישור</button>
@@ -72,9 +72,9 @@
 
     <script>
         const images = [
-            { src: 'a.jpeg', correct: true }, { src: 'e.jpeg', correct: false },
-            { src: 'b.jpeg', correct: true }, { src: 'f.jpeg', correct: false },
-            { src: 'g.jpeg', correct: false }, { src: 'c.jpeg', correct: true },
+            { src: 'a.jpeg', correct: true }, { src: 'e.jpeg', correct: true },
+            { src: 'b.jpeg', correct: true }, { src: 'f.jpeg', correct: true },
+            { src: 'g.jpeg', correct: true }, { src: 'c.jpeg', correct: false },
             { src: 'h.jpeg', correct: false }, { src: 'd.jpeg', correct: true },
             { src: 'i.jpeg', correct: false }
         ];
